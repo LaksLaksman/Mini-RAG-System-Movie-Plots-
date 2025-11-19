@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+env/
+venv/
+notebooks/pipeline_old.ipynb
+.env/
+.env
